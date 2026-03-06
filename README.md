@@ -1,4 +1,4 @@
-# 🔴⚪ DIAC Professional Counter - Auto Start Version
+# 🔴⚪ People Professional Counter - Auto Start Version
 
 ![Python](https://img.shields.io/badge/Python-3.8+-blue)
 ![YOLOv8](https://img.shields.io/badge/YOLOv8-Latest-brightgreen)
